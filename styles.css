@@ -1,11 +1,25 @@
-/*
-  GritForge v2 website: one shared stylesheet.
-  Tokens mirror spec section 10 and src/theme/tokens.ts (the contrast-fixed
-  values). Light by default, dark through prefers-color-scheme. Nothing is
-  loaded from anywhere else: no web fonts, no images, no url().
-*/
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/open-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
-/* ---------- Tokens ---------- */
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/open-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
 
 :root {
   color-scheme: light dark;
@@ -13,13 +27,12 @@
   --font: "Open Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
     Helvetica, Roboto, Arial, sans-serif;
 
-  /* Light theme */
   --page: #f9fafb;
   --card: #ffffff;
   --sunken: #e9ecef;
   --text: #1e293b;
   --body: #343a40;
-  --muted: #64748b; /* never on sunken */
+  --muted: #64748b;
   --border-subtle: #e9ecef;
   --border: #ced4da;
   --accent: #0d7c82;
@@ -40,7 +53,6 @@
     0 10px 24px -10px rgba(13, 21, 36, 0.08);
   --shadow-raised: 0 6px 18px rgba(13, 21, 36, 0.08);
 
-  /* Hero band: the same in both themes */
   --hero-gradient: linear-gradient(
     115deg,
     #151d2b 0%,
@@ -56,12 +68,10 @@
   --hero-accent: #2f979e;
   --hero-flame: #f19937;
 
-  /* Sample card cells (the app's dark scope) */
   --cell-clean: #2f979e;
   --cell-slip: #c43a2b;
   --cell-before: rgba(255, 255, 255, 0.07);
 
-  /* Shape */
   --r-hero: 36px;
   --r-card: 28px;
   --r-card-md: 26px;
@@ -71,7 +81,6 @@
   --r-control: 12px;
   --r-pill: 999px;
 
-  /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
   --max: 1120px;
@@ -107,8 +116,6 @@
     --shadow-raised: 0 6px 18px rgba(0, 0, 0, 0.42);
   }
 }
-
-/* ---------- Base ---------- */
 
 *,
 *::before,
@@ -221,14 +228,6 @@ svg.icon {
   stroke-linejoin: round;
 }
 
-/* ---------- Hero band (header and hero) ---------- */
-
-/*
-  The band covers the header (banner) and the top of main, where the h1
-  sits. .shell is a one-column grid: row 1 is the header, and main spans
-  rows 2 and 3 as a subgrid (the hero, then the rest of the page). The
-  gradient is drawn once, behind rows 1 and 2, so it runs on unbroken.
-*/
 .shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -257,7 +256,6 @@ svg.icon {
   grid-template-rows: subgrid;
 }
 
-/* Browsers without subgrid: each part draws its own gradient. */
 @supports not (grid-template-rows: subgrid) {
   .shell::before {
     display: none;
@@ -318,8 +316,6 @@ svg.icon {
   min-height: 44px;
 }
 
-/* The GritForge mark (spec 13.14), drawn in the text colour: 30px tall like
-   the app's, and as wide as its 400 : 431.25 shape */
 .wordmark-mark {
   width: 28px;
   height: 30px;
@@ -411,8 +407,6 @@ svg.icon {
   gap: 10px 16px;
 }
 
-/* A status label, not a control: small and unfilled, so it doesn’t read
-   as a button. The App Store link takes this place at launch. */
 .status-label {
   padding: 3px 10px;
   border-radius: var(--r-pill);
@@ -436,7 +430,6 @@ svg.icon {
   color: var(--hero-text);
 }
 
-/* Compact band on the legal pages */
 .band-compact {
   padding-bottom: 8px;
 }
@@ -459,8 +452,6 @@ svg.icon {
   color: var(--hero-text);
   font-size: 0.9375rem;
 }
-
-/* ---------- Sample card (Welcome) ---------- */
 
 .sample {
   width: 100%;
@@ -610,7 +601,6 @@ svg.icon {
   stroke-linecap: round;
 }
 
-/* Under 14 px a cell carries a diagonal slash; from 14 px, a cross */
 .heat-grid .x {
   display: none;
   stroke-width: 2.5;
@@ -631,8 +621,6 @@ svg.icon {
     display: none;
   }
 }
-
-/* ---------- Sections ---------- */
 
 .section {
   padding-block: 56px;
@@ -783,7 +771,6 @@ svg.icon {
   padding-left: 1.2em;
 }
 
-/* Habit grid */
 .habits {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -843,7 +830,6 @@ svg.icon {
   vertical-align: 2px;
 }
 
-/* 0.75rem restates .tag’s size, which .habits span would otherwise beat */
 .habits .custom .tag {
   margin-left: 0;
   background: var(--card);
@@ -855,7 +841,6 @@ svg.icon {
   font-size: 0.9375rem;
 }
 
-/* Plans */
 .plans {
   display: grid;
   gap: 16px;
@@ -948,13 +933,11 @@ svg.icon {
   white-space: nowrap;
 }
 
-/* Privacy columns */
 .privacy-cols {
   display: grid;
   gap: 16px;
 }
 
-/* FAQ */
 .faq {
   display: grid;
   gap: 10px;
@@ -1017,7 +1000,6 @@ svg.icon {
   max-width: 48rem;
 }
 
-/* Get help */
 .help {
   background: var(--sunken);
 }
@@ -1122,7 +1104,115 @@ svg.icon {
   font-weight: 600;
 }
 
-/* ---------- Footer ---------- */
+.post-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.post-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--r-card);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-raised);
+}
+
+.post-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--accent-soft);
+}
+
+.post-card-words {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 24px 26px 28px;
+}
+
+.post-card-topic {
+  color: var(--accent-text);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.post-card h3 {
+  font-size: 1.375rem;
+  line-height: 1.24;
+  font-weight: 700;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
+.post-card h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.post-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-card);
+}
+
+.post-card:hover h3 a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.post-card h3 a:focus-visible {
+  outline: none;
+}
+
+.post-card h3 a:focus-visible::after {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+
+.post-card-meta {
+  margin-top: 4px;
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 760px) {
+  .post-card-big {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 6fr);
+    align-items: center;
+    border-radius: 32px;
+  }
+
+  .post-card-big img {
+    height: 100%;
+    aspect-ratio: 3 / 2;
+  }
+
+  .post-card-big .post-card-words {
+    gap: 14px;
+    padding: 32px clamp(32px, 4vw, 64px);
+  }
+
+  .post-card-big h3 {
+    font-size: clamp(1.75rem, 1.2rem + 1.7vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.026em;
+  }
+}
 
 .site-footer {
   padding-block: 40px 48px;
@@ -1166,8 +1256,6 @@ svg.icon {
 .footer-fine p + p {
   margin-top: 6px;
 }
-
-/* ---------- Legal documents ---------- */
 
 .draft {
   margin-top: 28px;
@@ -1286,8 +1374,6 @@ tr:last-child td {
   border-bottom: 0;
 }
 
-/* ---------- Wider screens ---------- */
-
 @media (min-width: 560px) {
   :root {
     --gutter: 24px;
@@ -1335,8 +1421,6 @@ tr:last-child td {
     justify-self: end;
   }
 }
-
-/* ---------- Motion: only when people haven’t asked for less ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
   .rise {
