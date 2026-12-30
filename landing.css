@@ -116,11 +116,6 @@
     --cell-slip: #c43a2b;
     --cell-before: rgba(255, 255, 255, 0.07);
   }
-
-  .btn-primary:hover {
-    background: var(--accent-press);
-    color: var(--on-accent);
-  }
 }
 
 html {
@@ -212,6 +207,7 @@ body {
 .site-nav ul {
   gap: 4px 8px;
   align-items: center;
+  margin-right: -14px;
 }
 
 .site-nav a {
@@ -224,21 +220,6 @@ body {
 .site-nav a:hover {
   text-decoration: none;
   background: rgba(255, 255, 255, 0.6);
-}
-
-.site-nav li:last-child a {
-  min-height: 44px;
-  margin-left: 6px;
-  padding: 0 20px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 600;
-  box-shadow: var(--shadow-pill);
-}
-
-.site-nav li:last-child a:hover {
-  background: var(--accent-text);
-  color: var(--on-accent);
 }
 
 .band-hero {
@@ -306,12 +287,6 @@ body {
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
-}
-
-.hero-help {
-  color: var(--accent-text);
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.22em;
 }
 
 .hero-scene {
@@ -1426,7 +1401,7 @@ div + .u-title.lg {
   color: var(--u-slip);
 }
 
-.u-988 {
+.u-help {
   margin-top: calc(10 * var(--u));
   align-self: center;
   padding: calc(4 * var(--u));
@@ -2052,116 +2027,6 @@ div + .u-title.lg {
   line-height: 1.55;
 }
 
-.sec.help {
-  background: none;
-}
-
-.help-card {
-  --hp: clamp(24px, 4vw, 56px);
-  display: grid;
-  grid-template-columns:
-    calc((100% + 2 * var(--hp) - 48px) * 5 / 12 - var(--hp))
-    minmax(0, 1fr);
-  grid-template-rows: 1fr auto auto auto 1fr;
-  grid-template-areas:
-    ". lines"
-    "head lines"
-    "note lines"
-    "disc lines"
-    ". lines";
-  column-gap: 48px;
-  padding: var(--hp);
-  border-radius: 32px;
-  background: var(--accent-soft);
-}
-
-.help-head {
-  grid-area: head;
-  max-width: none;
-}
-
-.help-head .sec-line {
-  color: var(--body);
-}
-
-.help-body {
-  display: contents;
-}
-
-.help-body .lines {
-  grid-area: lines;
-  align-self: center;
-}
-
-.help-card .note {
-  grid-area: note;
-  margin-top: 36px;
-}
-
-.help-card .disclaimer {
-  grid-area: disc;
-  margin-top: 16px;
-}
-
-.lines {
-  max-width: none;
-  gap: 12px;
-}
-
-.line {
-  flex-wrap: nowrap;
-  padding: 18px 20px 18px 24px;
-  border-radius: 24px;
-  background: var(--card);
-  box-shadow: none;
-}
-
-.line-text {
-  flex: 1 1 auto;
-  min-width: 0;
-  gap: 4px;
-}
-
-.line-text b {
-  font-size: 1.125rem;
-  font-weight: 700;
-}
-
-.line-text span {
-  font-size: 1rem;
-}
-
-.line-actions {
-  flex: none;
-}
-
-.line .btn {
-  min-height: 44px;
-  min-width: 84px;
-  padding: 8px 20px;
-  font-weight: 700;
-}
-
-.line .btn-primary:hover {
-  background: var(--accent-text);
-}
-
-.help .note {
-  font-size: var(--t-small);
-  line-height: 1.55;
-  color: var(--body);
-  max-width: 40rem;
-}
-
-.help .disclaimer {
-  font-size: var(--t-small);
-  text-wrap: balance;
-}
-
-.nb {
-  white-space: nowrap;
-}
-
 .sec-faq .two {
   grid-template-areas:
     "head faq"
@@ -2281,6 +2146,24 @@ div + .u-title.lg {
 
 .site-footer nav {
   justify-self: end;
+}
+
+.footer-help {
+  grid-column: 1 / -1;
+  max-width: 44rem;
+  line-height: 1.8;
+}
+
+.footer-help:target {
+  border-radius: 2px;
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 14px var(--accent-soft);
+}
+
+.footer-help a {
+  margin-inline: -2px;
+  padding: 8px 2px;
+  white-space: nowrap;
 }
 
 .footer-fine {
@@ -2533,32 +2416,9 @@ div + .u-title.lg {
 
 @media (max-width: 959.98px) {
   .two,
-  .slips-grid,
-  .help-card {
+  .slips-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 36px;
-  }
-
-  .help-card {
-    grid-template-rows: none;
-    grid-template-areas:
-      "head"
-      "lines"
-      "note"
-      "disc";
-    row-gap: 0;
-  }
-
-  .help-body .lines {
-    margin-top: 28px;
-  }
-
-  .help-card .note {
-    margin-top: 24px;
-  }
-
-  .help-card .disclaimer {
-    margin-top: 20px;
   }
 
   .sec-faq .two {
@@ -2806,7 +2666,7 @@ div + .u-title.lg {
 
   .site-nav ul {
     gap: 4px 2px;
-    margin-left: -14px;
+    margin-inline: -14px 0;
   }
 
   .hero-lede {
@@ -2985,33 +2845,6 @@ div + .u-title.lg {
     line-height: 1.5;
   }
 
-  .help-card {
-    border-radius: 28px;
-    padding: 24px 16px;
-  }
-
-  .help-body .lines {
-    margin-top: 24px;
-  }
-
-  .help-head {
-    padding-inline: 4px;
-  }
-
-  .line {
-    flex-wrap: wrap;
-    padding: 18px;
-  }
-
-  .line-text {
-    flex-basis: 100%;
-  }
-
-  .help .note,
-  .help .disclaimer {
-    padding-inline: 4px;
-  }
-
   .support {
     padding: 22px 20px;
   }
@@ -3063,11 +2896,6 @@ div + .u-title.lg {
     padding: 0 10px;
     font-size: 0.875rem;
     white-space: nowrap;
-  }
-
-  .site-nav li:last-child a {
-    margin-left: 4px;
-    padding: 0 14px;
   }
 
   .lane-img {

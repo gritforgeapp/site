@@ -417,13 +417,6 @@ svg.icon {
   color: var(--hero-text);
 }
 
-.hero-help {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-weight: 600;
-}
-
 .hero-fine {
   font-size: 0.8125rem;
   line-height: 1.4;
@@ -836,11 +829,6 @@ svg.icon {
   font-size: 0.75rem;
 }
 
-.note {
-  margin-top: 16px;
-  font-size: 0.9375rem;
-}
-
 .plans {
   display: grid;
   gap: 16px;
@@ -1000,57 +988,6 @@ svg.icon {
   max-width: 48rem;
 }
 
-.help {
-  background: var(--sunken);
-}
-
-.help .section-head p {
-  color: var(--body);
-}
-
-.lines {
-  display: grid;
-  gap: 12px;
-  padding: 0;
-  list-style: none;
-  max-width: 48rem;
-}
-
-.line {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 16px;
-  padding: 18px;
-  border-radius: var(--r-list);
-  background: var(--card);
-  box-shadow: var(--shadow-xs);
-}
-
-.line-text {
-  flex: 1 1 14rem;
-  display: grid;
-  gap: 2px;
-}
-
-.line-text b {
-  color: var(--text);
-  font-size: 1.0625rem;
-  font-weight: 600;
-}
-
-.line-number {
-  color: var(--text);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.line-actions {
-  display: flex;
-  gap: 8px;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1096,12 +1033,6 @@ svg.icon {
   .btn:active {
     transform: scale(0.98);
   }
-}
-
-.disclaimer {
-  margin-top: 20px;
-  color: var(--text);
-  font-weight: 600;
 }
 
 .post-cards {

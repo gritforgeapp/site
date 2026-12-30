@@ -6,27 +6,12 @@
 .site-nav ul {
   gap: 4px 8px;
   align-items: center;
+  margin-right: -14px;
 }
 
 .site-nav a {
   padding: 0 14px;
   border-radius: var(--r-pill);
-}
-
-.site-nav li:last-child a,
-.site-nav li:last-child a:hover {
-  min-height: 44px;
-  margin-left: 6px;
-  padding: 0 20px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 600;
-  text-decoration: none;
-  box-shadow: 0 4px 12px -4px rgba(13, 124, 130, 0.35);
-}
-
-.site-nav li:last-child a:hover {
-  background: var(--accent-press);
 }
 
 @media (prefers-color-scheme: light) {
@@ -46,7 +31,7 @@
 
   .site-nav ul {
     gap: 4px 2px;
-    margin-left: -14px;
+    margin-inline: -14px 0;
   }
 }
 
@@ -59,11 +44,5 @@
 
   .site-nav ul {
     margin-left: -10px;
-  }
-
-  .site-nav li:last-child a,
-  .site-nav li:last-child a:hover {
-    margin-left: 4px;
-    padding: 0 14px;
   }
 }
