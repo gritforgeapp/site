@@ -878,8 +878,7 @@ svg.icon.flame {
   padding-block: var(--sp-sec);
 }
 
-.sec-checkin,
-.sec-faq {
+.sec-checkin {
   padding-top: 0;
 }
 
@@ -961,7 +960,6 @@ svg.icon.flame {
 
 .sec-checkin,
 .sec-habits,
-.sec-faq,
 .support {
   scroll-margin-top: 24px;
 }
