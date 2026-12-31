@@ -242,14 +242,29 @@ body {
   gap: 0;
   align-content: center;
   padding-bottom: 32px;
+
+  container-type: inline-size;
+}
+
+.hero-eyebrow {
+  margin-bottom: 14px;
+  font-size: var(--t-kicker);
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--text);
 }
 
 .hero h1 {
   font-size: var(--t-display);
+
+  font-size: min(var(--t-display), 12.4cqi);
   line-height: 1.02;
   font-weight: 700;
   letter-spacing: -0.03em;
-  max-width: 11ch;
+}
+
+.hero h1 .line {
+  display: block;
 }
 
 .hero-lede {
@@ -257,6 +272,21 @@ body {
   font-size: var(--t-lede);
   line-height: 1.4;
   color: var(--body);
+  max-width: 26rem;
+}
+
+@media (min-width: 1024px), (max-width: 389.98px) {
+  .hero-lede {
+    text-wrap: balance;
+  }
+}
+
+.hero-habits {
+  margin-top: 16px;
+  font-size: var(--t-small);
+  line-height: 1.6;
+  font-weight: 600;
+  color: var(--text);
   max-width: 26rem;
 }
 
@@ -1896,6 +1926,12 @@ div + .u-title.lg {
   font-weight: 700;
 }
 
+.htile-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
 .htile-sub {
   font-size: var(--t-small);
   line-height: 1.45;
@@ -2087,7 +2123,9 @@ div + .u-title.lg {
 
 .support {
   grid-area: support;
-  align-self: end;
+  align-self: start;
+  position: sticky;
+  top: 24px;
   margin-top: 0;
   padding: 26px;
   border-radius: 28px;
@@ -2303,6 +2341,12 @@ div + .u-title.lg {
     margin-top: 0;
   }
 
+  .htile-name .htile-sub {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
   .htiles .custom {
     grid-template-columns: minmax(0, 1fr);
     align-content: start;
@@ -2314,10 +2358,8 @@ div + .u-title.lg {
   }
 
   .htiles .custom b {
-    flex-wrap: nowrap;
     gap: 4px;
     font-size: 1rem;
-    white-space: nowrap;
   }
 
   .htiles .custom .htile-sub {
@@ -2377,10 +2419,6 @@ div + .u-title.lg {
     padding-bottom: 0;
   }
 
-  .hero h1 {
-    max-width: 12ch;
-  }
-
   .hero-scene {
     grid-template-columns: minmax(0, 1fr);
     width: 100%;
@@ -2435,6 +2473,7 @@ div + .u-title.lg {
   }
 
   .support {
+    position: static;
     margin-top: 32px;
   }
 
@@ -2673,8 +2712,12 @@ div + .u-title.lg {
     margin-top: 18px;
   }
 
+  .hero-habits {
+    margin-top: 12px;
+  }
+
   .status {
-    margin-top: 26px;
+    margin-top: 20px;
     gap: 12px 16px;
   }
 
@@ -2767,9 +2810,24 @@ div + .u-title.lg {
     transform: translateY(-50%);
   }
 
+  .htile-name {
+    display: contents;
+  }
+
   .htiles li:not(.custom) b {
+    order: 1;
     flex: 1 0 auto;
     white-space: nowrap;
+  }
+
+  .htiles li:not(.custom) .cbtn {
+    order: 2;
+  }
+
+  .htiles li:not(.custom) .htile-sub {
+    order: 3;
+    flex-basis: 100%;
+    margin-top: -4px;
   }
 
   .htiles .chip {
@@ -2936,6 +2994,11 @@ div + .u-title.lg {
     flex-basis: 100%;
   }
 
+  .htiles li:not(.custom) .htile-sub {
+    order: 1;
+    margin-top: -6px;
+  }
+
   .support {
     padding: 18px 14px;
   }
@@ -2948,6 +3011,11 @@ div + .u-title.lg {
 @media (max-width: 22.49rem) {
   .htiles li:not(.custom) b {
     flex-basis: 100%;
+  }
+
+  .htiles li:not(.custom) .htile-sub {
+    order: 1;
+    margin-top: -6px;
   }
 }
 

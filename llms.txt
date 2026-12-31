@@ -1,0 +1,50 @@
+# GritForge
+
+> GritForge is an app for iPhone and iPad that helps adults quit a bad habit: vaping or smoking, drinking, porn, weed, gambling, scrolling or sugar. It gives you one thing to do when a craving hits, and one square a day to mark clean or slip. A slip never resets your total. It’s free for one habit, with no ads. Coming soon to the App Store.
+
+- One thing to do until this craving passes. Say how strong it is and what’s behind it. You get one step, like slow breathing or a short walk. GritForge learns what works for you.
+- See every clean day add up. Track each day as one square, clean or slip. An evening reminder asks how today went. A missed check-in never counts against you.
+- A slip never resets your total. A slip ends your current streak and nothing else. Your clean days and your best streak stay.
+- A craving plan for the habit you’re quitting. Seven habits, each with its own craving plan. Free includes one, with no time limit. Pro adds the rest, plus habits of your own.
+- What you’re quitting is your business. Your habits, slips and notes are stored on your iPhone or iPad, not on our servers. Your account only identifies you.
+- Hidden on the Lock Screen. Habit names stay out of notifications unless you turn them on. Some, like porn and gambling, are never shown.
+- No ads, no analytics. Your data is never sold, shared for advertising or used to track you.
+- Face ID lock, if you want it. Turn it on and the app asks for Face ID or Touch ID before it opens.
+- Pro’s AI asks first. The first time you use each of Pro’s AI features, the app says what will be sent and who gets it, and asks. GritForge doesn’t save chats.
+
+Made by BURNOUT SOFTWARE DEVELOPMENT SERVICE. Support: support@burnoutsoftware.com
+
+### Questions
+
+**What is GritForge?** GritForge is an app for iPhone and iPad that helps adults quit a bad habit: vaping or smoking, drinking, porn, weed, gambling, scrolling or sugar. It gives you one thing to do when a craving hits, and one square a day to mark clean or slip. A slip never resets your total. It’s free for one habit, with no ads.
+
+**What do I do when a craving hits?** Do one thing right now, then check the craving again. In GritForge you tap the craving button, say how strong it is and what’s behind it, and get one step, such as slow breathing, a short walk or leaving the room. If it’s still strong, you get the next one. It learns what works for you.
+
+**What happens to my days if I slip?** You keep your days when you slip: your day count doesn’t go back to zero, and only your current streak ends. A slip never resets your total. The days since you started, your clean days and your best streak all stay. Logging a slip takes a couple of taps, and the app says “Thanks for being honest.” You can undo one logged by mistake.
+
+**Is GritForge free?** Yes, GritForge is free for one habit, with no time limit and no ads. Free includes the daily check-in, the calendar and stats, slip logging, reminders and the craving button with all its steps. Pro is an optional subscription that adds all seven habits at once, your own habits, an AI coach and more. You’re asked to pay only if you tap something that’s part of Pro.
+
+**Which habits can I quit with GritForge?** GritForge has seven habits built in: nicotine, porn, alcohol, weed, gambling, scrolling and sugar. The nicotine habit is called Vaping, and it covers smoking and pouches too. Free includes one habit. With Pro you can track all seven at once and add habits of your own, like texting an ex or checking their profile.
+
+**Can I use GritForge to quit drinking?** Yes, alcohol is one of GritForge’s seven built-in habits, with its own craving plan. If you drink heavily, read this before you stop: Stopping suddenly after heavy drinking can be dangerous and can cause seizures. Talk to a doctor before you stop. They can help you do it safely.
+
+**Can an app really help me quit a bad habit?** An app can’t quit for you, and GritForge doesn’t promise that you will. What it does is narrower. In a craving, it gives you one thing to do and keeps track of what helped. After a slip, it keeps your clean days and your best streak, so one slip is counted as one slip.
+
+**Can I get GritForge yet?** GritForge isn’t out yet. It’s coming soon to the App Store for iPhone and iPad, in the United States first. It needs iOS 17 or iPadOS 17 or later. There’s no Android app.
+
+**Do I need an account?** Yes, you need an account: you sign in with Apple, Google or your email. The account only identifies you. Your habits, slips and notes are stored on your iPhone or iPad, not on our servers.
+
+**Does GritForge sync or back up my data?** No, GritForge doesn’t sync between devices, and it doesn’t back up your habits, slips or notes. They’re stored on the iPhone or iPad you use, and we have no copy to restore from. Your own iPhone or iPad backup may include them. A second device starts with its own setup, and a Pro subscription follows your account.
+
+**Does GritForge work offline?** Yes, once you’re signed in, GritForge works without a connection. Checking in, the calendar, logging a slip and the craving button with its timers all work offline. Pro’s AI features need a connection.
+
+## Pages
+
+- [Home](https://gritforge.io/): Quit vaping, smoking, drinking, porn, weed, gambling, scrolling or sugar. One thing to do in a craving. A slip never resets your total. Free for one habit.
+- [Blog](https://gritforge.io/blog/): Short, plain reads about getting through urges, handling slips and quitting a habit. Every claim links to its source.
+- [Privacy Policy](https://gritforge.io/privacy.html)
+- [Terms of Use](https://gritforge.io/terms.html)
+
+## Blog posts
+
+- [How long does an urge last?](https://gritforge.io/blog/how-long-does-an-urge-last.html): Usually minutes, not hours. Here’s what the guides say, why they don’t agree, and what to do until it passes.
